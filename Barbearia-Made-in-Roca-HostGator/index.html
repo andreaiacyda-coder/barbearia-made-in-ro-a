@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Conheça as unidades da Barbearia Made in Roça em Mauá e Santo André. Consulte horários e agende pelo WhatsApp.">
+<title>Barbearia Made in Roça</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#C5C5C5;text-decoration:none}a:hover{color:#D0A66B}
+.pg{background:#050505;color:#F5F5F5;font:400 14px/1.5 Inter,Arial,sans-serif;container-type:inline-size}
+.pg *{box-sizing:border-box}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:88px;gap:16px}
+.logo{display:flex;align-items:center;color:#F5F5F5}
+.brand-logo{display:block;width:190px;height:72px;object-fit:cover;object-position:center;border-radius:4px}
+.nav{display:flex;gap:40px;font-size:13px}.nav a{padding:13px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:0 30px;border:1px solid #B88B52;border-radius:4px;background:#B88B52;color:#050505;font:600 13px Inter,Arial,sans-serif;cursor:pointer}
+.btn:hover{background:#D0A66B;color:#050505}
+.ghost{background:transparent;color:#D0A66B}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.gold{color:#B88B52}
+.ic{width:22px;height:22px;flex:none;background:url(./assets/d833055d211312087d5eaa8dc1d8dece.png) no-repeat;background-size:600% 100%}.i1{background-position:20% 0}.i2{background-position:40% 0}.i3{background-position:60% 0}.i4{background-position:80% 0}.i5{background-position:100% 0}.lg{width:34px;height:34px}
+.th{width:44px;height:44px;border-radius:6px;object-fit:cover;flex:none}
+.ft{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block}.row{display:flex;gap:12px}
+.hero{position:relative;min-height:520px;display:flex;align-items:center}
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 30%}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,5,5,.85) 20%,rgba(5,5,5,0) 55%);pointer-events:none}
+h1{font:400 52px/1.05 'Cormorant Garamond',Georgia,serif;letter-spacing:-1.2px;margin:14px 0}
+h2{font:400 32px/1.15 'Cormorant Garamond',Georgia,serif;margin:0}
+h3{font:600 14px/1.3 Inter,Arial,sans-serif;margin:0 0 20px;display:flex;gap:10px;align-items:center}
+.panel{background:#111;border:1px solid #292929;border-radius:8px;padding:32px}
+.head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0;padding:0;list-style:none}
+.steps li{display:flex;gap:12px;align-items:center;font-size:12px;color:#A8A8A8}
+.steps b{width:36px;height:36px;border-radius:50%;border:1px solid #555;display:grid;place-items:center;flex:none}
+.steps [aria-current] b{background:#B88B52;border-color:#B88B52;color:#050505}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#1B1B1B;border-radius:8px;padding:24px 0}
+.col{padding:0 18px;border-left:1px solid #303030;display:flex;flex-direction:column;gap:8px}.col:first-child{border:0}
+.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 12px;background:transparent;border:1px solid #303030;border-radius:6px;color:#F5F5F5;font:500 12px/1.6 Inter,Arial,sans-serif;text-align:left;cursor:pointer}
+.opt small{display:block;color:#C5C5C5;font-weight:400}
+.opt i{margin-left:auto;width:18px;height:18px;border-radius:50%;border:1px solid #858585;flex:none;font-style:normal;display:grid;place-items:center}
+.on{border-color:#B88B52}.on i{background:#B88B52;border-color:#B88B52;color:#050505}
+.av{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-size:12px}
+.cal span{color:#A8A8A8;font-size:10px;padding:6px 0}
+.cal button,.times button,.arrow{min-height:44px;background:transparent;border:0;color:#F5F5F5;font:inherit;cursor:pointer;padding:0;border-radius:6px}
+.cal button.off{color:#666;cursor:default}
+.cal .sel,.times .sel{background:#B88B52;color:#050505;font-weight:600}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.times button{border:1px solid #303030}
+dl{margin:0}dl div{padding:8px 0;border-bottom:1px solid #303030}dt{font-size:11px;color:#A8A8A8}dd{margin:0;font-size:13px}
+.total{display:flex;justify-content:space-between;align-items:center;padding:8px 0;font-size:18px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:20px}
+.feat>div{display:flex;flex-direction:column;gap:14px;font-size:12px;color:#C5C5C5}.feat strong{display:block;color:#F5F5F5;font-size:13px}.feat svg.i{width:34px;height:34px}
+footer{background:#0B0B0B;border-top:1px solid #292929;margin-top:24px;font-size:12px;color:#C5C5C5}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1.2fr;gap:24px;padding-top:32px;padding-bottom:24px}
+.foot nav,.foot>div{display:flex;flex-direction:column;gap:8px;align-items:flex-start}.foot strong{color:#F5F5F5}
+.copy{border-top:1px solid #292929;padding-top:18px;padding-bottom:18px}
+.branch-grid,.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.branch{display:flex;flex-direction:column;gap:14px;padding:24px;background:#111;border:1px solid #292929;border-radius:8px}
+.branch h3{margin:0;font:500 22px/1.2 'Cormorant Garamond',Georgia,serif}
+.branch p{margin:0;color:#C5C5C5}
+.rating{color:#E1BC83!important;font-weight:600}
+.branch dl{display:grid;gap:12px}.branch dl div{padding:0;border:0}.branch dt{margin-bottom:3px}.branch dd{color:#F5F5F5;line-height:1.5}
+.branch-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.branch-actions .btn{padding:0 16px}
+.review{padding:24px;background:#111;border:1px solid #292929;border-radius:8px}
+.review p{margin:12px 0 18px;color:#F5F5F5}
+.review small{color:#A8A8A8}
+.welcome{display:flex;align-items:center;gap:20px;padding:24px 0;border-top:1px solid #292929;border-bottom:1px solid #292929}
+.welcome p{margin:0;color:#C5C5C5}
+.notice{margin-top:18px;color:#A8A8A8;font-size:12px}
+button:focus-visible,a:focus-visible{outline:2px solid #E1BC83;outline-offset:3px}
+@container (max-width:1023px){.branch-grid,.review-grid,.feat,.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{display:none}}
+@container (max-width:767px){.branch-grid,.review-grid,.feat,.foot{grid-template-columns:minmax(0,1fr)}.branch{padding:20px}.panel{padding:20px 8px}h1{font-size:38px}.brand-logo{width:160px;height:62px}.photo{position:relative;inset:auto;height:300px;order:-1;width:100%;object-position:70% 30%}.hero{flex-direction:column;align-items:stretch}.hero .w{margin:0;padding-top:24px;padding-bottom:32px}.shade{display:none}.bar>.btn{display:none}.menu{display:grid!important}}
+.menu{display:none;place-items:center;width:44px;height:44px;background:transparent;border:0;color:#F5F5F5}
+.steps .now b{background:#B88B52;border-color:#B88B52;color:#050505}
+@container (max-width:1023px){.menu{display:grid}.bar{flex-wrap:wrap}.nav.open{display:flex;order:5;width:100%;flex-direction:column;gap:0}}
+</style>
+</helmet>
+<div class="pg">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="sc" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"></path></symbol>
+<symbol id="cl" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M8 2v4M16 2v4M3 10h18"></path></symbol>
+<symbol id="us" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-9 15-9 16 0"></path></symbol>
+<symbol id="md" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"></circle><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"></path></symbol>
+<symbol id="ch" viewBox="0 0 24 24"><path d="M7 13V3h10v10M4 13h16v4H4zM12 17v4M8 21h8"></path></symbol>
+<symbol id="cd" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path></symbol>
+</svg>
+<header id="inicio" style="background:#0B0B0B;border-bottom:1px solid #292929">
+<div class="w bar">
+<a class="logo" href="#inicio" aria-label="Barbearia Made in Roça — início"><img class="brand-logo" src="./assets/made-in-roca-logo.jpg" alt="Barbearia Made in Roça"></a>
+<nav id="main-nav" class="{{ navCls }}" aria-label="Principal" onClick="{{ closeMenu }}"><a href="#inicio">Início</a><a href="#unidades">Unidades</a><a href="#avaliacoes">Avaliações</a><a href="#sobre">Sobre</a></nav>
+<a class="btn ghost" href="https://linktr.ee/barbeariamadeinroca" target="_blank" rel="noopener">Agendar <svg class="i"><use href="#cl"></use></svg></a>
+<button class="menu" aria-label="Abrir ou fechar menu" aria-expanded="{{ menuExpanded }}" aria-controls="main-nav" onClick="{{ toggleMenu }}"><svg class="i"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</div>
+</header>
+<section class="hero">
+<img class="photo" src="./assets/4eafe6f75ec4bc424f83ed073ef5375c.jpg" alt="Cliente recebendo acabamento de barba com navalha">
+<div class="shade"></div>
+<div class="w" style="position:relative;width:100%">
+<div class="gold" style="font-size:12px;font-weight:600;letter-spacing:1px">MAUÁ • SANTO ANDRÉ</div>
+<h1>Tradição de roça,<br><span class="gold">acolhimento de verdade.</span></h1>
+<p style="max-width:390px;margin:0 0 24px">Barbearia Made in Roça: atendimento próximo, identidade própria e espaço para todo mundo.</p>
+<a class="btn" href="#unidades">Encontre sua unidade <svg class="i"><use href="#cl"></use></svg></a>
+</div>
+</section>
+<main class="w">
+<section class="panel" id="unidades">
+<div class="head"><h2>Encontre sua unidade</h2><a href="https://linktr.ee/barbeariamadeinroca" target="_blank" rel="noopener">Todos os canais e agendamentos →</a></div>
+<p class="notice">Escolha a unidade para consultar endereço, contato e opções de agendamento.</p>
+<div class="branch-grid">
+<article class="branch">
+<div><h3>Vila Bocaina</h3><p>Mauá · SP</p></div>
+<p class="rating" aria-label="Nota 4,9 de 5, com 625 avaliações">★ 4,9 <span>· 625 avaliações</span></p>
+<dl><div><dt>Endereço</dt><dd>R. Alm. Barroso, 98 A<br>Vila Bocaina, Mauá - SP, 09310-030</dd></div><div><dt>Horários</dt><dd>Seg–Sex: 09:00–20:30<br>Sáb: 09:00–18:30<br>Dom: fechado</dd></div><div><dt>Telefone</dt><dd><a href="tel:+5511971866339">(11) 97186-6339</a></dd></div></dl>
+<div class="branch-actions"><a class="btn" href="https://wa.me/message/REQAU27VV3U7G1" target="_blank" rel="noopener">Agendar pelo WhatsApp</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Alm.+Barroso,+98+A,+Vila+Bocaina,+Mau%C3%A1,+SP,+09310-030" target="_blank" rel="noopener">Como chegar</a></div>
+</article>
+<article class="branch">
+<div><h3>Parque São Vicente</h3><p>Mauá · SP</p></div>
+<p class="rating" aria-label="Nota 5,0 de 5, com 328 avaliações">★ 5,0 <span>· 328 avaliações</span></p>
+<dl><div><dt>Endereço</dt><dd>R. Clarisse de Jesus Lázaro Bedeschi, 191<br>Parque São Vicente, Mauá - SP, 09371-160</dd></div><div><dt>Horários</dt><dd>Seg–Sex: 09:00–20:30<br>Sáb: 09:00–18:30<br>Dom: fechado</dd></div><div><dt>Telefone</dt><dd><a href="tel:+5511980247513">(11) 98024-7513</a></dd></div></dl>
+<div class="branch-actions"><a class="btn" href="https://wa.me/message/RWVECJXIGVJCH1" target="_blank" rel="noopener">Agendar pelo WhatsApp</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Clarisse+de+Jesus+L%C3%A1zaro+Bedeschi,+191,+Parque+S%C3%A3o+Vicente,+Mau%C3%A1,+SP,+09371-160" target="_blank" rel="noopener">Como chegar</a></div>
+</article>
+<article class="branch">
+<div><h3>Vila Gilda</h3><p>Santo André · SP</p></div>
+<p class="rating" aria-label="Nota 4,9 de 5, com 307 avaliações">★ 4,9 <span>· 307 avaliações</span></p>
+<dl><div><dt>Endereço</dt><dd>Av. Gilda, 376<br>Vila Gilda, Santo André - SP, 09190-510</dd></div><div><dt>Horários</dt><dd>Consulte a disponibilidade da unidade no canal de agendamento.</dd></div><div><dt>Telefone</dt><dd><a href="tel:+5511949207756">(11) 94920-7756</a></dd></div></dl>
+<div class="branch-actions"><a class="btn" href="https://madeinrocabarbearia.booksy.com/a" target="_blank" rel="noopener">Agendar pelo app</a><a class="btn ghost" href="https://wa.me/message/OTD2YNCRCDCPA1" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Gilda,+376,+Vila+Gilda,+Santo+Andr%C3%A9,+SP,+09190-510" target="_blank" rel="noopener">Como chegar</a></div>
+</article>
+</div>
+</section>
+<section class="panel" id="avaliacoes" style="margin-top:24px">
+<div class="head"><h2>Quem passa por aqui recomenda</h2><a href="https://linktr.ee/barbeariamadeinroca" target="_blank" rel="noopener">Conheça os canais oficiais →</a></div>
+<div class="review-grid">
+<article class="review"><div class="rating">★ 4,9 · Vila Bocaina</div><p>“Ambiente agradável, funcionários super gente boa e serviço de qualidade!”</p><small>Avaliação compartilhada no Google</small></article>
+<article class="review"><div class="rating">★ 5,0 · Parque São Vicente</div><p>“Ótimo lugar, top e com ótimos profissionais!”</p><small>Avaliação compartilhada no Google</small></article>
+<article class="review"><div class="rating">★ 4,9 · Vila Gilda</div><p>“O espaço com decoração temática e bebidas geladas para comodidade.”</p><small>Avaliação compartilhada no Google</small></article>
+</div>
+<p class="notice">Notas e trechos conforme as informações enviadas; avaliações e contagens podem mudar.</p>
+</section>
+<section class="panel" id="sobre" style="margin-top:24px">
+<div class="welcome"><span class="ic i3 lg" aria-hidden="true"></span><div><h2>Um espaço para todo mundo</h2><p>A Barbearia Made in Roça se apresenta como um negócio de empreendedoras e acolhedor à comunidade LGBTQ+. Respeito e bom atendimento fazem parte da experiência.</p></div></div>
+</section>
+</main>
+<footer id="contato">
+<div class="w foot">
+<div><a class="logo" href="#inicio" aria-label="Barbearia Made in Roça — início"><img class="brand-logo" src="./assets/made-in-roca-logo.jpg" alt="Barbearia Made in Roça"></a><span>Tradição, cuidado e acolhimento em Mauá e Santo André.</span><a href="https://linktr.ee/barbeariamadeinroca" target="_blank" rel="noopener">Instagram, serviços e agendamentos</a></div>
+<nav aria-label="Navegação do rodapé"><strong>Navegação</strong><a href="#inicio">Início</a><a href="#unidades">Unidades</a><a href="#avaliacoes">Avaliações</a><a href="#sobre">Sobre</a></nav>
+<div><strong>Unidades</strong><a href="#unidades">Vila Bocaina · Mauá</a><a href="#unidades">Parque São Vicente · Mauá</a><a href="#unidades">Vila Gilda · Santo André</a></div>
+<div><strong>Agendamento</strong><a href="https://linktr.ee/barbeariamadeinroca" target="_blank" rel="noopener">Escolha seu canal oficial</a><a href="https://madeinrocabarbearia.booksy.com/a" target="_blank" rel="noopener">Aplicativo · Santo André</a></div>
+</div>
+<div class="w copy">© Barbearia Made in Roça</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2150}}'>
+class Component extends DCLogic {
+state = { menu: false };
+renderVals() {
+const st = this.state;
+return {
+menuExpanded: st.menu ? 'true' : 'false',
+navCls: st.menu ? 'nav open' : 'nav',
+toggleMenu: () => this.setState({ menu: !st.menu }),
+closeMenu: () => this.setState({ menu: false })
+};
+}
+}</script>
+</body>
+</html>
